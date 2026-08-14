@@ -1,0 +1,1625 @@
+/* ==========================================================================
+   Configurações Gerais e Variáveis
+   ========================================================================== */
+:root {
+    --bg-color: #1a0b2e;
+    /* Roxo escuro de fundo */
+    --text-primary: #ffffff;
+    --text-secondary: #b3a1ca;
+    --font-titles: 'Cinzel', serif;
+    --font-body: 'Plus Jakarta Sans', sans-serif;
+    --gradient-btn: linear-gradient(90deg, #a855f7 0%, #3b82f6 100%);
+    --border-color: rgba(255, 255, 255, 0.15);
+    --bg-color: #090214;
+    --card-bg: #130924;
+    --card-border: #291647;
+    --tag-bg: #1c0e35;
+    --text-primary: #ffffff;
+    --text-secondary: #b0a2cc;
+    --purple-bright: #9d4edd;
+    --purple-light: #c8b1f5;
+    --gold: #ffd700;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-box: border-box;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    /* Rolagem suave nativa */
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    overflow-x: hidden;
+    position: relative;
+    line-height: 1.6;
+}
+
+html,
+body {
+    overflow-x: hidden;
+    width: 100%;
+}
+
+/* Elementos decorativos (Estrelas de fundo) */
+.star {
+    position: absolute;
+    color: rgba(255, 255, 255, 0.2);
+    font-size: 1.5rem;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.star-1 {
+    top: 15%;
+    right: 20%;
+    font-size: 2.5rem;
+}
+
+.star-2 {
+    top: 30%;
+    right: 30%;
+}
+
+.star-3 {
+    top: 45%;
+    left: 5%;
+    font-size: 2rem;
+}
+
+.star-4 {
+    top: 55%;
+    left: 18%;
+}
+
+/* ==========================================================================
+   Header & Menu de Navegação
+   ========================================================================== */
+.navbar {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000;
+    width: auto;
+}
+
+.container {
+    margin-bottom: 30vh;
+}
+
+.nav-container {
+    background: rgba(26, 11, 46, 0.6);
+    border: 1px solid var(--border-color);
+    border-radius: 30px;
+    padding: 6px 8px;
+    backdrop-filter: blur(10px);
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 5px;
+}
+
+.nav-link {
+    color: var(--text-secondary);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    padding: 8px 18px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--text-primary);
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* Botão sanduíche para Mobile */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--text-primary);
+    font-size: 1.2rem;
+    cursor: pointer;
+    padding: 5px 10px;
+}
+
+/* ==========================================================================
+   Barra Lateral (Redes Sociais)
+   ========================================================================== */
+.social-sidebar {
+    position: fixed;
+    left: 25px;
+    top: 15%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    z-index: 100;
+}
+
+.social-sidebar a {
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+    text-decoration: none;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-sidebar a:hover {
+    color: var(--text-primary);
+    transform: scale(1.1);
+}
+
+/* ==========================================================================
+   Seção Hero (Capa)
+   ========================================================================== */
+.hero-section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 100px 20px 0px 20px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-container {
+    max-width: 800px;
+    width: 100%;
+}
+
+/* Avatar com órbita */
+.avatar-wrapper {
+    position: relative;
+    width: 130px;
+    height: 130px;
+    margin: 0 auto 30px auto;
+}
+
+.avatar-circle {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 2px solid #a855f7;
+}
+
+.avatar-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Ícones Orbitantes */
+.orbit-icon {
+    position: absolute;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid var(--border-color);
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+    backdrop-filter: blur(4px);
+}
+
+/* Distribuição manual simulando o arco da imagem */
+.icon-1 {
+    top: -5px;
+    left: -10px;
+}
+
+.icon-2 {
+    top: 25px;
+    left: -30px;
+}
+
+.icon-3 {
+    top: 25px;
+    right: -30px;
+}
+
+.icon-4 {
+    bottom: 15px;
+    right: -25px;
+}
+
+.icon-5 {
+    bottom: -12px;
+    right: 20px;
+}
+
+/* Tipografia Hero */
+.hero-subtitle {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    margin-bottom: 5px;
+    font-weight: 400;
+}
+
+.hero-title {
+    font-family: var(--font-titles);
+    font-size: 4rem;
+    font-weight: 400;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.hero-description {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    max-width: 620px;
+    margin: 0 auto 40px auto;
+    font-weight: 300;
+}
+
+/* Botões */
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 35px;
+    border-radius: 30px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-gradient {
+    background: var(--gradient-btn);
+    color: var(--text-primary);
+}
+
+.btn-gradient:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--text-secondary);
+    border: 1px solid var(--border-color);
+}
+
+.btn-outline:hover {
+    color: var(--text-primary);
+    border-color: var(--text-primary);
+    background: rgba(255, 255, 255, 0.05);
+}
+
+/* Setas indicativas de Scroll */
+.scroll-indicator {
+    position: absolute;
+    bottom: 40px;
+    right: 5%;
+    display: flex;
+    flex-direction: column;
+    gap: -5px;
+    opacity: 0.4;
+}
+
+.scroll-indicator i {
+    font-size: 1rem;
+    margin-top: -6px;
+}
+
+/* ==========================================================================
+   Seção Sobre
+   ========================================================================== */
+.about-section {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    padding: 0px 10% 40px 15%;
+    /* Espaço extra na esquerda devido ao menu social */
+    position: relative;
+    z-index: 2;
+}
+
+.about-container {
+    max-width: 1200px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 60px;
+    align-items: start;
+}
+
+.about-title-side h2 {
+    font-family: var(--font-body);
+    font-size: 3.2rem;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+.about-text-side {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.about-text-side p {
+    color: var(--text-secondary);
+    font-size: 1.05rem;
+    font-weight: 300;
+    text-align: justify;
+}
+
+/* ==========================================================================
+   Seção Como eu trabalho
+   ========================================================================== */
+/* --- CABEÇALHO --- */
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+    padding: 0 10px;
+}
+
+.header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.header h2 {
+    font-size: 1.8rem;
+    color: var(--purple-light);
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.header p {
+    color: var(--text-secondary);
+    font-size: 1rem;
+    line-height: 1.6;
+    max-width: 100vh;
+    margin: 0 auto;
+}
+
+/* --- ACCORDION COMPONENT --- */
+.accordion-item {
+    background-color: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    margin-top: 32px;
+    margin-left: 30vh;
+    margin-right: 30vh;
+}
+
+.accordion-item:hover {
+    border-color: var(--purple-bright);
+    box-shadow: 0 10px 30px rgba(157, 78, 221, 0.05);
+}
+
+/* Topo do card (Gatilho de clique) */
+.accordion-header {
+    display: flex;
+    align-items: flex-start;
+    padding: 60px;
+    width: 110vh;
+    max-width: 800px;
+    cursor: pointer;
+    user-select: none;
+    position: relative;
+    gap: 25px;
+    margin: 10 px;
+}
+
+.accordion-item,
+.summary-card {
+
+    width: 100%;
+    max-width: 850px;
+
+    margin: 0 auto 30px;
+
+}
+
+.step-number {
+    font-size: 4rem;
+    font-weight: 700;
+    color: var(--purple-bright);
+    line-height: 0.8;
+    min-width: 50px;
+}
+
+.step-info {
+    flex: 1;
+    padding-right: 30px;
+}
+
+.step-title {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.step-title span {
+    color: var(--purple-light);
+}
+
+.step-description {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* Seta de fechar/abrir */
+.arrow-icon {
+    font-size: 1.2rem;
+    color: var(--text-secondary);
+    transition: transform 0.3s ease;
+    position: absolute;
+    right: 30px;
+    top: 35px;
+}
+
+/* --- CONTEÚDO EXPANSÍVEL --- */
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height .4s ease;
+    padding: 0 30px;
+}
+
+.content-inner {
+    padding-bottom: 30px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding-top: 20px;
+}
+
+/* Grid de Tags/Ferramentas */
+.tags-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.tag {
+    background-color: var(--tag-bg);
+    border: 1px solid rgba(255, 255, 255, 0.03);
+    border-radius: 8px;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    transition: background 0.2s;
+}
+
+.tag:hover {
+    background-color: rgba(157, 78, 221, 0.15);
+    color: var(--text-primary);
+}
+
+.tag i {
+    color: var(--purple-light);
+    font-size: 1.1rem;
+}
+
+/* Link de Estudo Completo */
+.study-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--purple-light);
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    float: right;
+    transition: color 0.2s;
+}
+
+.study-link:hover {
+    color: var(--text-primary);
+}
+
+.study-link .circle-arrow {
+    width: 28px;
+    height: 28px;
+    border: 1px solid var(--purple-bright);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.8rem;
+    transition: background 0.2s;
+}
+
+.study-link:hover .circle-arrow {
+    background-color: var(--purple-bright);
+}
+
+/* --- ESTADO ATIVO DO ACCORDION --- */
+
+
+.accordion-item.active .accordion-content {
+    max-height: 600px;
+    /* Altura máxima para animação smooth */
+}
+
+.accordion-item.active .arrow-icon {
+    transform: rotate(180deg);
+}
+
+/*PARA SETA VIRAR*/
+.accordion-icon {
+    transition: transform .3s ease;
+}
+
+.accordion-item.active .accordion-icon {
+    transform: rotate(180deg);
+}
+
+/* --- FOOTER RESUMO CARD --- */
+.summary-card {
+    background: linear-gradient(135deg, #130924 0%, #200d3d 100%);
+    border: 1px solid var(--card-border);
+    border-radius: 16px;
+    padding: 25px 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+
+    margin: 32px, 10vh, 40vh, 10vh; 
+}
+
+.summary-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.sparkle-icon {
+    width: 50px;
+    height: 50px;
+    background: rgba(157, 78, 221, 0.2);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--purple-light);
+    font-size: 1.3rem;
+    flex-shrink: 0;
+}
+
+.summary-text h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 6px;
+    line-height: 1.4;
+}
+
+.summary-text p {
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    line-height: 1.4;
+}
+
+/* Botão Principal */
+.btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background-color: var(--purple-bright);
+    color: white;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 30px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    white-space: nowrap;
+    transition: opacity 0.2s;
+}
+
+.btn-primary:hover {
+    opacity: 0.9;
+}
+
+/* Rodapé de Tags de Conceito */
+.footer-concepts {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    margin-top: 15px;
+    opacity: 0.7;
+}
+
+.star-divider {
+    color: var(--gold);
+    font-size: 0.6rem;
+}
+
+/* --- meus Projetos --- */
+
+.projects {
+    max-width: 1300px;
+    margin: auto;
+    margin-bottom: 10vh;
+    padding:  0 10% 0 10%;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    align-items: stretch;
+}
+
+.left-column {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.right-column {
+    display: flex;
+    align-self: stretch;
+}
+
+.card.big-card {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.big-card img {
+    width: 100%;
+    border-radius: 18px;
+    display: block;
+
+    margin-top: 20px;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+}
+
+.right-column .content {
+    flex: 1;
+}
+
+.card {
+    background:
+        rgba(18, 8, 35, 0.8);
+
+    border: 1px solid rgba(183, 113, 255, .25);
+
+    border-radius: 28px;
+
+    padding: 32px;
+
+    backdrop-filter: blur(20px);
+
+    box-shadow:
+        0px 0px 40px rgba(128, 0, 255, .12);
+}
+
+.right-column {
+    display: flex;
+    align-items: stretch;
+}
+
+.right-column>.card {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    width: 100%;
+    /* CONTROLADORES DE ESPAÇO: */
+    margin-top: 80px;
+    /* Cria o espaçamento ANTES do título (afasta da seção de cima) */
+    padding-bottom: 80px;
+    /* Cria o espaçamento DEPOIS do título (afasta dos cards abaixo) */
+
+    /* Garante que o container limpe comportamentos flutuantes anteriores */
+    display: block;
+    height: auto;
+}
+
+.header-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.icon {
+    width: 90px;
+    height: 90px;
+
+    border-radius: 22px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 40px;
+
+    background:
+        linear-gradient(180deg,
+            #7f4dff,
+            #4d1b90);
+}
+
+.number {
+    font-size: 45px;
+    font-weight: 700;
+    color: #a767ff;
+}
+
+.esp {
+    margin: 0;
+    text-align: center;
+    font-size: 2.5rem;
+    /* Ajuste o tamanho caso necessário */
+}
+
+.title-card {
+    margin: 0;
+    /* Remove as margens padrão do h3 para não desalinhá-lo */
+    font-size: 1.17em;
+}
+
+.meta-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    /* Espaçamento horizontal entre Ícone, Número e Título */
+    flex: 1;
+    /* Permite que o container ocupe o espaço necessário */
+    margin-right: 16px;
+    /* Garante que o título não cole no "Ver mais" */
+}
+
+.header-card {
+    display: flex;
+    justify-content: space-between;
+    /* Afasta o bloco da esquerda do "Ver mais" */
+    align-items: center;
+}
+
+.header-card h2 {
+    margin-top: 8px;
+    font-size: 38px;
+    max-width: 500px;
+}
+
+
+.header-card a {
+    margin-left: auto;
+    color: #b46dff;
+    text-decoration: none;
+    font-weight: 600;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    white-space: nowrap;
+
+}
+
+hr {
+    margin: 30px 0;
+    border: none;
+    height: 1px;
+    background:
+        rgba(255, 255, 255, .08);
+}
+
+.content h3 {
+    color: #e8d5ff;
+    margin-bottom: 10px;
+    margin-top: 14px;
+}
+
+.content p {
+    color: #bfb7d4;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.case-button {
+    margin: 60px auto;
+    display: block;
+
+    background:
+        rgba(25, 10, 40, .8);
+
+    border: 1px solid rgba(183, 113, 255, .35);
+
+    color: white;
+
+    padding: 25px 60px;
+
+    border-radius: 24px;
+
+    font-size: 24px;
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+.case-button:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0px 10px 40px rgba(157, 76, 255, .25);
+}
+
+/* ==========================================================================
+   Contato
+   ========================================================================== */
+
+.contact {
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background:
+        radial-gradient(circle at top,
+            #170023,
+            #04000a 70%);
+
+    position: relative;
+    overflow: hidden;
+}
+
+.profile img {
+    width: 140px;
+    height: 140px;
+
+    border-radius: 50%;
+
+    border: 3px solid #B86CFF;
+
+    box-shadow:
+        0 0 40px rgba(184, 108, 255, .45);
+}
+
+.profile {
+    text-align: center;
+}
+
+.profile h2 {
+    margin-top: 30px;
+
+    font-size: 60px;
+    font-weight: 700;
+}
+
+.profile span {
+    color: #B86CFF;
+}
+
+.profile p {
+    color: #cfc4df;
+    font-size: 26px;
+
+    margin-top: 20px;
+}
+
+.input-wrapper {
+    width: min(800px, 90vw);
+    margin-top: 50px;
+
+    position: relative;
+
+    border: 1px solid rgba(184, 108, 255, .4);
+    border-radius: 50px;
+
+    background: rgba(255, 255, 255, .03);
+    backdrop-filter: blur(15px);
+}
+
+.input-wrapper input {
+    width: 100%;
+
+    background: none;
+    border: none;
+    outline: none;
+
+    padding: 25px 90px 25px 35px;
+
+    color: white;
+    font-size: 28px;
+}
+
+.input-wrapper button {
+
+    position: absolute;
+
+    right: 15px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    width: 55px;
+    height: 55px;
+
+    border: none;
+
+
+    background: rgba(12, 8, 18, 100);
+
+    color: #B86CFF;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+/* ==========================================================================
+   Projeto carajás
+   ========================================================================== */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.hero-video video {
+    width: 100%;
+    border-radius: 30px;
+    border: 1px solid rgba(183, 113, 255, .25);
+    box-shadow: 0 0 60px rgba(138, 43, 226, .25);
+}
+
+.nav-links {
+    display: flex;
+    background: rgba(255, 255, 255, 0.03);
+    padding: 6px 16px;
+    border-radius: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    gap: 24px;
+}
+
+.nav-links a {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2s;
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+    color: var(--text-purple);
+}
+
+.btn-talk {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+    padding: 8px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* Container */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 14px;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+/* Hero Section */
+.project-hero {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 40px;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.badge {
+    display: inline-block;
+    background: rgba(139, 92, 246, 0.15);
+    color: var(--text-purple);
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 16px;
+}
+
+.project-title {
+    font-size: 38px;
+    line-height: 1.15;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.project-description {
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+/* Meta Data */
+.meta-grid {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.meta-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--text-purple);
+}
+
+.meta-label {
+    display: block;
+    font-size: 10px;
+    color: var(--text-muted);
+    letter-spacing: 0.5px;
+}
+
+.meta-value {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+/* Ferramentas */
+.tools-label {
+    display: block;
+    font-size: 10px;
+    color: var(--text-muted);
+    letter-spacing: 0.5px;
+    margin-bottom: 12px;
+}
+
+.tools-icons {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.tool-icon {
+    width: 24px;
+    height: 24px;
+}
+
+.tool-icon-lucide {
+    width: 24px;
+    height: 24px;
+    color: #fff;
+}
+
+/* Vídeo */
+.video-container {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 0 25px var(--purple-glow);
+    border: 1px solid rgba(139, 92, 246, 0.3);
+    background-color: #000;
+}
+
+.video-container video {
+    width: 100%;
+    display: block;
+    border-radius: 16px;
+}
+
+/* Problema e Oportunidade */
+.section-subtitle {
+    color: var(--text-purple);
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    margin-bottom: 24px;
+}
+
+.problem-layout {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.problem-text p {
+    color: var(--text-muted);
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.card {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.card-icon {
+    color: var(--text-purple);
+    margin-bottom: 12px;
+}
+
+.card h3 {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.card p {
+    color: var(--text-muted);
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+/* Banner de Oportunidade */
+.opportunity-banner {
+    background: var(--card-bg);
+    border: 1px solid rgba(139, 92, 246, 0.4);
+    padding: 24px 30px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.banner-icon {
+    color: var(--text-purple);
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+}
+
+.opportunity-banner p {
+    font-size: 15px;
+    color: var(--text-muted);
+    line-height: 1.5;
+}
+
+.opportunity-banner strong {
+    color: var(--text-main);
+}
+
+/* ==========================================================================
+   Responsividade (Mobile & Tablet)
+   ========================================================================== */
+@media (max-width:1100px) {
+
+    h1 {
+        font-size: 56px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .left-column {
+        gap: 24px;
+    }
+
+    .big-card {
+        min-height: auto;
+    }
+
+     .accordion-item,
+    .summary-card {
+        width: 100% !important;
+        max-width: 800px !important;
+        /* Ajuste para bater com o max-width do seu parágrafo se ele tiver um */
+        margin-left: auto !important;
+        margin-right: auto !important;
+        box-sizing: border-box !important;
+    }
+
+}
+
+@media (max-width: 992px) {
+    .about-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .about-title-side h2 {
+        font-size: 2.5rem;
+    }
+
+         .accordion-item,
+         .summary-card {
+             width: 100% !important;
+             max-width: 800px !important;
+             /* Ajuste para bater com o max-width do seu parágrafo se ele tiver um */
+             margin-left: auto !important;
+             margin-right: auto !important;
+             box-sizing: border-box !important;
+         }
+}
+
+@media (max-width: 768px) {
+
+    /* Ajustes na Barra de Navegação para Mobile */
+    body {
+        padding: 20px;
+    }
+
+    .navbar {
+        width: 90%;
+        top: 15px;
+    }
+
+    .nav-container {
+        width: 8vh;
+        display: flex;
+        justify-content: flex-end;
+        padding: 10px 15px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-menu {
+        display: none;
+        /* Controlado via JS */
+        flex-direction: column;
+        position: absolute;
+        top: 55px;
+        left: 0;
+        width: max-content;
+        min-width: 220px;
+        background: rgba(26, 11, 46, 0.95);
+        border: 1px solid var(--border-color);
+        border-radius: 15px;
+        padding: 15px;
+        gap: 10px;
+        backdrop-filter: blur(15px);
+    }
+
+    .nav-menu.open {
+        display: flex;
+    }
+
+    .nav-link {
+        display: block;
+        padding: 10px;
+    }
+
+    /* Esconde barra lateral de redes sociais em telas muito pequenas para dar espaço */
+    .social-sidebar {
+        position: static;
+        flex-direction: row;
+        justify-content: center;
+        margin-bottom: -40px;
+        padding-top: 20px;
+    }
+
+    .hero-section {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .hero-title {
+        font-size: 2.8rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .about-section {
+        padding: 80px 20px;
+    }
+
+    .scroll-indicator {
+        display: none;
+        /* Oculta indicador lateral no mobile */
+    }
+
+    /*cads projetos*/
+    body {
+        padding: 30px 20px;
+    }
+
+    h1 {
+        font-size: 42px;
+        margin-bottom: 40px;
+    }
+
+    .header-card {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .header-card a {
+        margin-left: 0;
+    }
+
+    .icon {
+        width: 70px;
+        height: 70px;
+        font-size: 30px;
+    }
+
+    .number {
+        font-size: 32px;
+    }
+
+    .header-card h2 {
+        font-size: 28px;
+    }
+
+    .content p {
+        font-size: 18px;
+    }
+
+    .case-button {
+        width: 100%;
+        padding: 20px;
+        font-size: 18px;
+    }
+
+    .projects {
+        width: 100%;
+        max-width: none;
+    }
+
+    /* 1. Ajustes do Container Geral */
+    .container {
+        padding: 0 20px;
+        /* Garante que o conteúdo não cole nas bordas da tela */
+    }
+
+    /* 2. Ajustes do Cabeçalho */
+    .header h1 {
+        font-size: 2rem;
+        /* Diminui o título principal para não quebrar feio */
+    }
+
+    .header h2 {
+        font-size: 1.5rem;
+    }
+
+    .header p {
+        font-size: 1rem;
+        max-width: 100%;
+        /* Permite que o texto ocupe toda a largura disponível */
+    }
+
+    .accordion-item,
+    .summary-card {
+        width: 100% !important;
+        max-width: 800px !important;
+        /* Ajuste para bater com o max-width do seu parágrafo se ele tiver um */
+        margin-left: auto !important;
+        margin-right: auto !important;
+        box-sizing: border-box !important;
+    }
+
+    /* 3. Ajuste do Accordion Header (Número + Títulos) */
+    .accordion-header {
+        display: flex !important;
+        flex-direction: row !important;
+        /* Força voltar a ser lado a lado */
+        align-items: flex-start !important;
+        gap: 20px !important;
+        position: relative !important;
+        padding-right: 60px;
+        width: 100%;
+    }
+
+    /* Reposiciona a seta para o canto superior direito */
+    .arrow-icon {
+        position: absolute;
+        top: 20px;
+        right: 10px;
+    }
+
+    /* 4. Grid de Tags (Abaixo do texto de descrição) */
+    .tags-grid {
+        /* Muda de 2 colunas fixas para 1 coluna em celulares muito pequenos */
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    /* Ajusta o tamanho do número para não roubar espaço do bloco de texto */
+    .step-number {
+        font-size: 3rem !important;
+        line-height: 1 !important;
+        margin: 0 !important;
+        flex-shrink: 0 !important;
+        /* Impede o número de esmagar */
+    }
+
+    /* Garante que o bloco de informações ocupe o restante do espaço horizontal */
+    .step-info {
+        flex: 1 !important;
+    }
+
+    .step-title,
+    .step-description    {
+        word-break: break-word;
+    }
+
+    /* 3. Ajusta o grid de tags interno para duas colunas em 768px para não esticar muito */
+    .tags-grid {
+        display: grid !important;
+        grid-template-columns: 1fr 1fr !important;
+        /* Mantém 2 colunas no tablet */
+        gap: 16px !important;
+    }
+
+
+}
+
+@media (max-width: 600px) {
+    .accordion-header {
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .step-number {
+        font-size: 2.5rem;
+    }
+
+    .step-title {
+        font-size: 1.1rem;
+    }
+
+    .accordion-content {
+        padding: 0 20px;
+
+    }
+
+    .tags-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .summary-card {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+    }
+
+    .btn-primary {
+        width: 100%;
+        justify-content: center;
+    }
+
+    body {
+        padding: 30px 20px;
+    }
+
+    h1 {
+        font-size: 42px;
+        margin-bottom: 40px;
+    }
+
+    .header-card {
+        flex-wrap: wrap;
+    }
+
+    .icon {
+        width: 70px;
+        height: 70px;
+        font-size: 30px;
+    }
+
+    .number {
+        font-size: 32px;
+    }
+
+    .header-card h2 {
+        font-size: 28px;
+    }
+
+    .content p {
+        font-size: 18px;
+    }
+
+    .case-button {
+        width: 100%;
+        padding: 20px;
+        font-size: 18px;
+    }
+
+    .input-wrapper button {
+
+        position: absolute;
+
+        right: 15px;
+        top: 50%;
+
+        transform: translateY(-50%);
+
+        width: 55px;
+        height: 55px;
+
+        border: none;
+
+
+        background: rgba(12, 8, 18, 100);
+
+        color: #B86CFF;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        cursor: pointer;
+
+        transition: .3s;
+    }
+
+    .input-wrapper button {
+        width: 35px;
+        height: 35px;
+    }
+
+
+}

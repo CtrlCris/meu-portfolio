@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cristina Leite | Product Designer</title>
+    <!-- Fontes do Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome para os Ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Arquivo CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    
+<body>
+
+    <!-- Header / Menu de Navegação -->
+    <header class="navbar">
+        <nav class="nav-container">
+            <button class="menu-toggle" aria-label="Abrir menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#inicio" class="nav-link">Início</a></li>
+                <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                <li><a href="#projetos" class="nav-link">Projetos</a></li>
+                <li><a href="#contato" class="nav-link">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Barra Lateral Fixa de Redes Sociais -->
+    <aside class="social-sidebar">
+        <a href="https://www.instagram.com/ui_anote/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/in/cristina-leite-493595166/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://github.com/CtrlCris" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="mailto:tech.cristinaleite@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="E-mail"><i class="far fa-envelope"></i></a>
+    </aside>
+
+    <!-- Elementos Decorativos de Fundo (Estrelas/Brilhos) -->
+    <div class="star star-1">✦</div>
+    <div class="star star-2">✦</div>
+    <div class="star star-3">✦</div>
+    <div class="star star-4">✦</div>
+
+    <!-- SEÇÃO 1: Início / Capa -->
+    <section id="inicio" class="hero-section">
+        <div class="hero-container">
+            <!-- Foto de Perfil com os mini-ícones orbitando -->
+            <div class="avatar-wrapper">
+                <div class="avatar-circle">
+                    <!-- Substitua pelo caminho real da sua foto -->
+                    <img src="img/Intersect.png" alt="Cristina Leite" class="avatar-img">
+                </div>
+                <!-- Ícones flutuantes ao redor da foto -->
+                <span class="orbit-icon icon-1"><i class="fas fa-code"></i></span>
+                <span class="orbit-icon icon-2"><i class="fas fa-palette"></i></span>
+                <span class="orbit-icon icon-3"><i class="fas fa-mobile-alt"></i></span>
+                <span class="orbit-icon icon-4"><i class="fas fa-chart-pie"></i></span>
+                <span class="orbit-icon icon-5"><i class="fas fa-bezier-curve"></i></span>
+            </div>
+
+            <p class="hero-subtitle">Olá, eu sou</p>
+            <h1 class="hero-title">Cristina Leite</h1>
+            <p class="hero-description">
+                Desenvolvo produtos digitais unindo a precisão da Engenharia da Computação ao design centrado no usuário.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projetos" class="btn btn-gradient">Ver projetos</a>
+                <a href="#contato" class="btn btn-outline">Vamos Conversar</a>
+            </div>
+        </div>
+        
+        <!-- Indicador de Scroll (Setas para baixo) -->
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+            <i class="fas fa-chevron-down"></i>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- SEÇÃO 2.1: Sobre / Me Conheça Mais Um Pouco -->
+    <section id="sobre" class="about-section">
+        <div class="about-container">
+            <div class="about-title-side">
+                <h2>Me</h2>
+                <h2>Conheça</h2>
+                <h2>Um Pouco</h2>
+                <h2>Mais !</h2>  
+            </div>
+            <div class="about-text-side">
+             <p>Sou Cristina Leite, Product Designer formada em Engenharia da Computação. Minha trajetória une design centrado no usuário e viabilidade técnica, permitindo uma atuação completa em todo o ciclo de vida do produto digital — da estratégia de UX e facilitação ágil à entrega visual em alta fidelidade e desenvolvimento Front-end.</p>    
+             <p>Com total clareza no diálogo e handoff com engenharia, transformo dados e dores complexas em soluções escaláveis, elegantes e focadas nos objetivos de negócio.</p>
+            </div>
+        </div>
+              
+
+    </section>
+
+    <!--SEÇÃO 2.2: Sobre/ Como eu trabalho-->
+    <section >
+        <div class="container">
+        
+            <header class="header">
+                <h1>Como Eu Trabalho:</h1>
+                <h2>Do Problema Ao Código</h2>
+                <p>Meu processo não é linear, mas é altamente estruturado. Por ter formação técnica e visão de negócio, transito
+                    por todas as etapas de maturação de um produto, garantindo que o design seja centrado no usuário e
+                    perfeitamente viável para a engenharia.</p>
+            </header>
+        
+            <div class="accordion-item active">
+                <div class="accordion-header">
+                    <div class="step-number">1.</div>
+                    <div class="step-info">
+                        <div class="step-title">Imersão e Alinhamento <span>(Discovery)</span></div>
+                        <div class="step-description">Antes de desenhar qualquer linha, eu busco entender as regras de negócio,
+                            os objetivos da empresa e quem é o usuário final.</div>
+                    </div>
+                    <div class="arrow-icon"><i class="fa-solid fa-chevron-down"></i></div>
+                </div>
+                <div class="accordion-content">
+                    <div class="content-inner">
+                        <div class="tags-grid">
+                            <div class="tag"><i class="fa-solid fa-magnifying-glass"></i> Pesquisa qualitativa</div>
+                            <div class="tag"><i class="fa-solid fa-chart-simple"></i> Benchmark análise</div>
+                            <div class="tag"><i class="fa-solid fa-users-rectangle"></i> Workshops e facilitação</div>
+                            <div class="tag"><i class="fa-solid fa-route"></i> Mapeamento de dores</div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        
+            <div class="accordion-item active">
+                <div class="accordion-header">
+                    <div class="step-number">2.</div>
+                    <div class="step-info">
+                        <div class="step-title">Arquitetura e Estrutura <span>(UX Design)</span></div>
+                        <div class="step-description">Com os dados validados, é hora de estruturar a lógica do produto para
+                            garantir que a jornada seja simples, fluida e intuitiva.</div>
+                    </div>
+                    <div class="arrow-icon"><i class="fa-solid fa-chevron-down"></i></div>
+                </div>
+                <div class="accordion-content">
+                    <div class="content-inner">
+                        <div class="tags-grid">
+                            <div class="tag"><i class="fa-solid fa-user-gear"></i> Jornada do usuário</div>
+                            <div class="tag"><i class="fa-solid fa-sitemap"></i> Arq. da informação</div>
+                            <div class="tag"><i class="fa-solid fa-border-top-left"></i> Wireframes e fluxos</div>
+                            <div class="tag"><i class="fa-solid fa-vial-circle-check"></i> Testes de usabilidade</div>
+                        </div>
+                       
+                    </div>
+                </div>
+            </div>
+        
+            <div class="accordion-item active">
+                <div class="accordion-header">
+                    <div class="step-number">3.</div>
+                    <div class="step-info">
+                        <div class="step-title">Refinamento e Consistência <span>(UI Design)</span></div>
+                        <div class="step-description">Aqui a solução ganha vida visual. Eu transformo a estrutura em uma
+                            interface elegante, moderna e acessível, sempre alinhada à identidade da marca.</div>
+                    </div>
+                    <div class="arrow-icon"><i class="fa-solid fa-chevron-down"></i></div>
+                </div>
+                <div class="accordion-content">
+                    <div class="content-inner">
+                        <div class="tags-grid">
+                            <div class="tag"><i class="fa-solid fa-cubes"></i> Design System</div>
+                            <div class="tag"><i class="fa-solid fa-table-cells-large"></i> Componentes e padrões</div>
+                            <div class="tag"><i class="fa-solid fa-desktop"></i> High Fidelity UI</div>
+                            <div class="tag"><i class="fa-solid fa-wand-magic-sparkles"></i> Prototipação interativa</div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        
+            <div class="accordion-item active">
+                <div class="accordion-header">
+                    <div class="step-number">4.</div>
+                    <div class="step-info">
+                        <div class="step-title">Viabilidade e Implementação <span>(Handoff & Front-End)</span></div>
+                        <div class="step-description">O design só gera valor real quando vai para o ar. Esta é a etapa onde o
+                            meu perfil se destaca.</div>
+                    </div>
+                    <div class="arrow-icon"><i class="fa-solid fa-chevron-down"></i></div>
+                </div>
+                <div class="accordion-content">
+                    <div class="content-inner">
+                        <div class="tags-grid">
+                            <div class="tag"><i class="fa-solid fa-code"></i> Handoff p/ dev</div>
+                            <div class="tag"><i class="fa-solid fa-file-lines"></i> Documentação e specs</div>
+                            <div class="tag"><i class="fa-solid fa-code-pull-request"></i> Acomp. de implementação</div>
+                            <div class="tag"><i class="fa-solid fa-rocket"></i> Testes pós-launch</div>
+                        </div>
+                       
+                    </div>
+                </div>
+            </div>
+        
+            <div class="summary-card active">
+                <div class="summary-left">
+                    <div class="sparkle-icon"><i class="fa-regular fa-star"></i></div>
+                    <div class="summary-text">
+                        <h3>Em resumo: eu projeto pensando em quem vai usar e construo respeitando quem vai programar.</h3>
+                        <p>Do entendimento do negócio até a implementação, meu objetivo é criar produtos desejáveis para
+                            usuários e viáveis para engenharia.</p>
+                    </div>
+                </div>
+                
+            </div>
+        
+        </div>
+
+        <!--SEÇÃO 3: Meus projetos-->
+        <!-- =========================
+             SEÇÃO 3: Meus Projetos
+        ========================= -->
+        
+        <section id="projetos" class="projects">
+        
+            <header class="header">
+                <h1 class="esp">Meus projetos</h1>
+            </header>
+        
+            <div class="grid">
+        
+                <!-- =========================
+                     COLUNA ESQUERDA
+                ========================== -->
+        
+                <div class="left-column">
+        
+                    <!-- CARD 01 -->
+                    <article class="card">
+        
+                        <div class="header-card">
+        
+                            <div class="meta-card">
+        
+                                <span class="number">01.</span>
+        
+                                <h3 class="title-card">
+                                    Portfólio De Materiais De Construção (Carajás)
+                                </h3>
+        
+                            </div>
+        
+                            <a href="./projetoCarajas/projetoCarajas.html" target="_blank" rel="noopener noreferrer">
+                                Ver mais →
+                            </a>
+        
+                        </div>
+        
+                        <hr>
+        
+                        <div class="content">
+        
+                            <h3>Tema:</h3>
+        
+                            <p>
+                                UX Research e Inovação 3D:
+                                Elevando o Engajamento Digital
+                                no Setor de Construção Civil.
+                            </p>
+        
+                            <h3>Competências:</h3>
+        
+                            <p>
+                                UX Research,
+                                Product Thinking,
+                                Design System e
+                                Resolução de Problemas Complexos.
+                            </p>
+        
+                        </div>
+        
+                    </article>
+        
+                    <!-- CARD 02 -->
+        
+                    <article class="card">
+        
+                        <div class="header-card">
+        
+                            <div class="meta-card">
+        
+                                <span class="number">02.</span>
+        
+                                <h3 class="title-card">
+                                    Projetos De Ponta A Ponta
+                                    (Cases Do Behance)
+                                </h3>
+        
+                            </div>
+        
+                            <a href="https://www.behance.net/cristinlealle" target="_blank" rel="noopener noreferrer">
+                                Ver mais →
+                            </a>
+        
+                        </div>
+        
+                        <hr>
+        
+                        <div class="content">
+        
+                            <h3>Tema:</h3>
+        
+                            <p>
+                                Product Design do zero:
+                                soluções digitais completas
+                                para cenários reais.
+                            </p>
+        
+                            <h3>Competências:</h3>
+        
+                            <p>
+                                Metodologias de Design,
+                                Componentização e
+                                Resolução de Problemas Complexos.
+                            </p>
+        
+                        </div>
+        
+                    </article>
+        
+                </div>
+        
+                <!-- =========================
+                     COLUNA DIREITA
+                ========================== -->
+        
+                <div class="right-column">
+        
+                    <article class="card big-card">
+        
+                        <div class="header-card">
+        
+                            <div class="meta-card">
+        
+                                <span class="number">03.</span>
+        
+                                <h3 class="title-card">
+                                    Sistemas Digitais e
+                                    Plataforma LACAM
+                                </h3>
+        
+                            </div>
+        
+                            <a href="https://apps-lacam.unifesspa.edu.br/nf-dashboard/inicio/" target="_blank"
+                                rel="noopener noreferrer">
+                                Ver mais →
+                            </a>
+        
+                        </div>
+        
+                        <hr>
+        
+                        <div class="content">
+        
+                            <h3>Tema:</h3>
+        
+                            <p>
+                                UI Design & Código:
+                                Projetando e Implementando
+                                Sistemas de Alta Fidelidade.
+                            </p>
+        
+                            <h3>Competências:</h3>
+        
+                            <p>
+                                UI Design Avançado,
+                                Scrum e Front-end.
+                            </p>
+        
+                        </div>
+        
+                        <img class="project-image" src="img/Inicio black.png" alt="Dashboard LACAM">
+        
+                    </article>
+        
+                </div>
+        
+            </div>
+        
+        </section>
+
+    <!--SEÇÃO 4: Contato-->
+    <section id="contato" class="contact">
+    
+        <div class="stars"></div>
+    
+        <div class="profile">
+            <img src="img/Intersect.png" alt="Foto">
+    
+            <h2>
+                Ficou Alguma <span>Dúvida?</span>
+            </h2>
+    
+            <p>
+                Vamos bater um papo?
+                Estou à disposição no que precisar!
+            </p>
+        </div>
+    
+        <form id="contactForm">
+    
+            <div class="input-wrapper">
+    
+                <input type="email" id="email" placeholder="Digite seu email" required />
+    
+                <button type="submit">
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                
+                        <path d="M22 2L11 13" />
+                        <path d="M22 2L15 22L11 13L2 9L22 2Z" />
+                
+                    </svg>
+                
+                </button>
+    
+            </div>
+    
+        </form>
+    
+    </section>
+
+    <!-- Arquivo JavaScript -->
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</body>
+</html>
